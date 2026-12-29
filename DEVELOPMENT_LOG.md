@@ -15,3 +15,7 @@ Problems solved
 - Moved the project from the pendrive to C: by cloning from GitHub
 - Recreated .venv (the old one had no activation script or pip)
 - Agreed spec version 1.1
+
+Phase 0 complete
+- Merged PR #1 (initial documents) and PR #2 (spec 1.1)
+- Next: Phase 1, news collection and storage
