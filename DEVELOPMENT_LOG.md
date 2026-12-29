@@ -11,5 +11,7 @@ Problems solved
 - "Dubious ownership" on E: drive: added the folder to safe.directory
 - Empty files were staged: save before git add, check the diff before commit
 
-Pending
-- Agree spec version 1.1
+## 2026-12-29
+- Moved the project from the pendrive to C: by cloning from GitHub
+- Recreated .venv (the old one had no activation script or pip)
+- Agreed spec version 1.1

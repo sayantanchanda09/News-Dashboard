@@ -7,3 +7,4 @@ Status: project setup. No features are built yet.
 ## Documents
 - [Architecture](ARCHITECTURE.md)
 - [Development log](DEVELOPMENT_LOG.md)
+- [Specification](SPEC.md)
